@@ -11,6 +11,13 @@ GraphGenerator::GraphGenerator(int n)
     gen = default_random_engine(rd());
 }
 
+GraphGenerator::GraphGenerator(int n, unsigned int seed)
+    : numVertices(n),
+      gen(seed),
+      dist(0.0, 1.0),
+      wdist(0.1, 10.0) {
+}
+
 int GraphGenerator::getNumVertices() const {
     return numVertices;
 }

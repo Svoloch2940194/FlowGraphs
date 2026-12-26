@@ -19,6 +19,9 @@ private:
 
 public:
     GraphGenerator(int n);
+    // Детерминированный генератор с фиксированным seed (удобно для
+    // воспроизводимых бенчмарков и MPI, где граф должен совпадать на всех рангах).
+    GraphGenerator(int n, unsigned int seed);
 
     int getNumVertices() const;
 
